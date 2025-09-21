@@ -60,7 +60,7 @@ without the need to install a graphics software.
 Clone the repo and install the requirements (use python3.9).
 
 ```shell
-pip install -r requirements.txt
+pip install -r requirements.txt_bak
 ```
 
 Download the SMPL, SMPL-X, MANO, FLAME body models:

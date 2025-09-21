@@ -1,0 +1,21 @@
+[project]
+name = "body-model-visualizer"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "chumpy>=0.70",
+    "ipdb>=0.13.13",
+    "joblib>=1.5.2",
+    "loguru>=0.7.3",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "open3d>=0.19.0",
+    "scipy>=1.16.2",
+    "smplx>=0.1.28",
+    "torch>=2.8.0",
+    "tqdm>=4.67.1",
+]
+
+[tool.uv.extra-build-dependencies]
+      chumpy = ["pip"]

@@ -244,18 +244,18 @@ class AppWindow:
         Settings.LIT, Settings.UNLIT, Settings.NORMALS, Settings.DEPTH
     ]
 
-    BODY_MODEL_NAMES = ["SMPL", "SMPLX", "MANO", "FLAME"]
+    BODY_MODEL_NAMES = ["SMPL"]#, "SMPLX", "MANO", "FLAME"]
     BODY_MODEL_GENDERS = {
-        'SMPL': ['neutral', 'male', 'female'],
-        'SMPLX': ['neutral', 'male', 'female'],
-        'MANO': ['neutral'],
-        'FLAME': ['neutral', 'male', 'female']
+        'SMPL': ['neutral'],#, 'male', 'female'],
+        #'SMPLX': ['neutral', 'male', 'female'],
+        #'MANO': ['neutral'],
+        #'FLAME': ['neutral', 'male', 'female']
     }
     BODY_MODEL_N_BETAS = {
         'SMPL': 10,
-        'SMPLX': 10,
-        'MANO': 10,
-        'FLAME': 10,
+        #'SMPLX': 10,
+        #'MANO': 10,
+        #'FLAME': 10,
     }
     CAM_FIRST = True
 

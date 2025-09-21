@@ -1,7 +1,23 @@
+# Python 3.12 / NumPy 2.x compatibility helpers
+
+from __future__ import annotations
+
+# Use collections.abc in Python 3.10+ (Python 3.12 no longer supports collections.Iterable)
+from collections.abc import Iterable, Mapping, Sequence  # replace legacy imports if used
+
+import numpy as np
+
+# NumPy 2.x removed legacy aliases; provide safe shims so older code keeps running
+if not hasattr(np, "float"):   # NumPy >= 2.0
+    np.float = float   # type: ignore[attr-defined]
+    np.int = int       # type: ignore[attr-defined]
+    np.bool = bool     # type: ignore[attr-defined]
+    np.object = object # type: ignore[attr-defined]
+    np.complex = complex  # type: ignore[attr-defined]
+
 # joint names are borrowed from Vassilis' ExPose code
 # https://github.com/vchoutas/expose/blob/master/expose/data/targets/keypoints.py
 
-import numpy as np
 import open3d as o3d
 
 
